@@ -70,6 +70,7 @@ gpu = [
 ]
 cast-value-rs = ["cast-value-rs"]
 cli = ["typer"]
+jpegxl = ["imagecodecs"]
 optional = ["universal-pathlib"]
 
 [project.scripts]

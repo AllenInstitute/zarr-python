@@ -5,6 +5,7 @@ from zarr.codecs.bytes import BytesCodec, Endian
 from zarr.codecs.cast_value import CastValue
 from zarr.codecs.crc32c_ import Crc32cCodec
 from zarr.codecs.gzip import GzipCodec
+from zarr.codecs.jpegxl import JpegXlCodec
 from zarr.codecs.numcodecs import (
     BZ2,
     CRC32,
@@ -44,6 +45,7 @@ __all__ = [
     "Crc32cCodec",
     "Endian",
     "GzipCodec",
+    "JpegXlCodec",
     "ScaleOffset",
     "ShardingCodec",
     "ShardingCodecIndexLocation",
@@ -62,6 +64,7 @@ register_codec("bytes", BytesCodec)
 register_codec("endian", BytesCodec)
 register_codec("crc32c", Crc32cCodec)
 register_codec("gzip", GzipCodec)
+register_codec("jpegxl", JpegXlCodec)
 register_codec("scale_offset", ScaleOffset)
 register_codec("sharding_indexed", ShardingCodec)
 register_codec("zstd", ZstdCodec)
